@@ -8,7 +8,7 @@
 - **Filière :** MIAGE
 - **Groupe :** Groupe 2
 - **Email de rendu :** `r4gamia@gmail.com`
-- **Lien GitHub :** _À compléter avec l'URL du dépôt GitHub_
+- **Lien GitHub :** https://github.com/mal09225/boutique
 
 ---
 
